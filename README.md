@@ -128,6 +128,9 @@ Tools marked (free) work without connecting.
 | `save_messages` | Save the message you wrote for each creator, a direct message or an email, with the campaign. Nothing is sent. |
 | `review_matches` | Confirm or reject posts that may belong to the campaign. Confirming one for a creator who has not been charged yet asks for a confirmation code first. Rejecting needs no code. |
 | `campaign_report` | Totals, a line for each creator and a link to send to your client. |
+| `get_thread` | The email thread with one creator: their address, your connected mailbox and the recent emails. |
+| `send_emails` | Send the campaign's saved email drafts from your connected mailbox. Asks for a confirmation code first. |
+| `send_reply` | Send one reply in an existing email thread from your connected mailbox. Asks for a confirmation code first. |
 | `get_account` | Your credits, what is left of today's free part, and prices. |
 | `get_job` | Result of a run that was still going. |
 
@@ -151,7 +154,7 @@ Your assistant checks with you before a paid run.
 
 ## Privacy
 
-The server reads public Instagram profiles and posts. It cannot see private accounts or direct messages, and it does not post, send messages or read anyone's inbox. Your own Instagram account is never involved. lookfluence keeps your key, the reports and lists you create, and a log of which tools ran. Chat connections are tied to your key, and you can revoke any connected app on https://lookfluence.com/mcp. Details: [Privacy policy](https://lookfluence.com/privacy-policy) and [Terms of service](https://lookfluence.com/terms-of-service).
+The server reads public Instagram profiles and posts. It cannot see private accounts or direct messages, and it never posts. If you connect your mailbox to a campaign on lookfluence.com, it can email that campaign's creators and send replies after you confirm with a code. It reads only the emails between you and those creators. Your own Instagram account is never involved. lookfluence keeps your key, the reports and lists you create, and a log of which tools ran. Chat connections are tied to your key, and you can revoke any connected app on https://lookfluence.com/mcp. Details: [Privacy policy](https://lookfluence.com/privacy-policy) and [Terms of service](https://lookfluence.com/terms-of-service).
 
 ## Support
 
