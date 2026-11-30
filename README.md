@@ -131,26 +131,12 @@ Tools marked (free) work without connecting.
 | `get_thread` | The email thread with one creator: their address, your connected mailbox and the recent emails. |
 | `send_emails` | Send the campaign's saved email drafts from your connected mailbox. Asks for a confirmation code first. |
 | `send_reply` | Send one reply in an existing email thread from your connected mailbox. Asks for a confirmation code first. |
-| `get_account` | Your credits, what is left of today's free part, and prices. |
+| `get_account` | Your credits and the current prices. |
 | `get_job` | Result of a run that was still going. |
 
 ## Pricing
 
-Prices are in credits. 1 credit = $0.01. Every key gets 100 free credits a day, reset at midnight UTC. Opening a saved report, a niche list or one of your lists is always free. You can add credits on your account page at https://lookfluence.com/account.
-
-| Tool | Price |
-|---|---|
-| Profile analysis | 6 credits per new profile |
-| Hashtag search | 5 credits per hashtag |
-| Creator research by brief | 25 credits |
-| Hashtag or username generator | 10 credits |
-| Bio generator | 3 credits |
-| Caption generator | 1 credit |
-| Recent followers export | 10 credits |
-| Campaigns | 200 credits per creator who agrees or first posts |
-| Saved reports, comparisons, profile history, similar creators, niche lists, creators by hashtag, saved lists | Free |
-
-Your assistant checks with you before a paid run.
+Reading is free: saved reports, comparisons, profile history, similar creators, niche lists, creators by hashtag and your saved lists. Other runs use credits from your lookfluence account. `get_account` shows your balance and the current prices, and your assistant checks with you before any paid run. You can add credits on your account page at https://lookfluence.com/account.
 
 ## Privacy
 
