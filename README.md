@@ -119,6 +119,8 @@ Tools marked (free) work without connecting.
 | `generate_bio` | Variants of an Instagram bio. |
 | `generate_caption` | Caption variants for a photo. |
 | `export_recent_followers` | The latest 200 followers or followings of a public account. |
+| `run_deep_check` | A deep check of one profile: whether its followers and engagement look real, who the audience is, how its brand posts perform, a verdict and a PDF to share. Asks for a confirmation code before any credits are taken. |
+| `get_deep_report` | A deep check you already bought, with a link to its PDF. |
 | `save_list`, `add_to_list`, `remove_from_list`, `get_list`, `my_lists` | Keep lists of creators under your connection. |
 | `my_campaigns` | Your influencer campaigns, with how many creators each has and how many have posted. |
 | `get_campaign` | One campaign with its creators, their stages, messages and posts. |
@@ -136,7 +138,7 @@ Tools marked (free) work without connecting.
 
 ## Pricing
 
-Reading is free: saved reports, comparisons, profile history, similar creators, niche lists, creators by hashtag and your saved lists. Other runs use credits from your lookfluence account. `get_account` shows your balance and the current prices, and your assistant checks with you before any paid run. You can add credits on your account page at https://lookfluence.com/account.
+Reading is free: saved reports, comparisons, profile history, similar creators, niche lists, creators by hashtag, your saved lists and the deep checks you bought. Other runs use credits from your lookfluence account. `get_account` shows your balance and the current prices, and your assistant checks with you before any paid run. You can add credits on your account page at https://lookfluence.com/account.
 
 ## Privacy
 
