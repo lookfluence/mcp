@@ -124,9 +124,9 @@ Tools marked (free) work without connecting.
 | `save_list`, `add_to_list`, `remove_from_list`, `get_list`, `my_lists` | Keep lists of creators under your connection. |
 | `my_campaigns` | Your influencer campaigns, with how many creators each has and how many have posted. |
 | `get_campaign` | One campaign with its creators, their stages, messages and posts. |
-| `create_campaign` | Start a campaign for a brand, with a name and a brief. |
+| `create_campaign` | Start a campaign for a brand, with a name and a brief. Before your first top-up an account runs one campaign of up to 20 creators; after it, up to five of 500 each. |
 | `add_to_campaign` | Add creators by username, or from one of your lists. |
-| `update_creators` | Move creators between stages and edit their details. Moving a creator to Agreed asks for a confirmation code before any credits are taken. |
+| `update_creators` | Move creators between stages and edit their details. Moving a creator to Agreed or Product sent asks for a confirmation code before any credits are taken. |
 | `save_messages` | Save the message you wrote for each creator, a direct message or an email, with the campaign. Nothing is sent. |
 | `review_matches` | Confirm or reject posts that may belong to the campaign. Confirming one for a creator who has not been charged yet asks for a confirmation code first. Rejecting needs no code. |
 | `campaign_report` | Totals, a line for each creator and a link to send to your client. |
