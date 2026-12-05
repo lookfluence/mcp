@@ -121,7 +121,9 @@ Tools marked (free) work without connecting.
 | `export_recent_followers` | The latest 200 followers or followings of a public account. |
 | `run_deep_check` | A deep check of one profile: whether its followers and engagement look real, who the audience is, how its brand posts perform, a verdict and a PDF to share. Asks for a confirmation code before any credits are taken. |
 | `get_deep_report` | A deep check you already bought, with a link to its PDF. |
-| `save_list`, `add_to_list`, `remove_from_list`, `get_list`, `my_lists` | Keep lists of creators under your connection. |
+| `save_list`, `add_to_list`, `remove_from_list`, `get_list`, `my_lists` | Keep lists of creators under your connection. List names are unique per account, ignoring case. |
+| `rename_list`, `copy_list` | Rename a list and add a short description; copy a list (or a shared list link) into a new saved list. |
+| `combine_lists`, `also_in_lists` | Merge 2 to 10 lists (union, intersection, difference) with a count-only preview; see which of your other lists and campaigns already hold a list's creators. |
 | `my_campaigns` | Your influencer campaigns, with how many creators each has and how many have posted. |
 | `get_campaign` | One campaign with its creators, their stages, messages and posts. |
 | `create_campaign` | Start a campaign for a brand, with a name and a brief. Before your first top-up an account runs one campaign of up to 20 creators; after it, up to five of 500 each. |
